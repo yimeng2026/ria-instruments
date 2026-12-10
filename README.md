@@ -66,3 +66,11 @@ python instruments/mathlib_provenance.py     # 需要本地 mathlib checkout
 ```
 
 校验已发布产物哈希：`evidence-schema` 的 `tools/provenance_check.py`（另有 `--recount` 在 CI 中复算）。
+
+
+## 自检与可移植性
+
+- 本仓所有已发布数字都可离线复算；共享仪器在 `instruments/lib.py`。
+- CI 每次跑 `python instruments/lib.py`（回归自测，覆盖本项目真实犯过的 5 类错）与 `compileall`。
+- 误差界、运行前提与凭据策略见 **PORTABILITY.md**（要点：未闭合块注释仅 8 个文件，
+  故 `sorry` 真值区间 [571, 579]，`axiom` 260 为准确值）。

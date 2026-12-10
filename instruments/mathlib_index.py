@@ -1,6 +1,6 @@
-// mli.py
-// 输出：对被钉住的 mathlib checkout 建声明名索引（122,917 个 theorem/lemma 名）
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# mli.py
+# 输出：对钉住的 mathlib checkout 建声明名索引
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 import json
 import os

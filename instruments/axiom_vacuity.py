@@ -1,6 +1,6 @@
-// vacuity.py
-// 输出：解释 263 与 260 的差额（3 行位于块注释内）并扫描空虚前提
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# vacuity.py
+# 输出：263 与 260 的差额解释 + 空虚前提扫描
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Vacuous-premise scan across all 260 axiom declarations + exact UTF-8 dumps of key sites."""
 import io

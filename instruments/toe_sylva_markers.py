@@ -1,6 +1,6 @@
-// pinned.py
-// 输出：从指定 commit 的 tarball 计算 22,453 个 .lean 的 marker（词级/代码区），产出 reports/toe-sylva-markers-*.json
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# pinned.py
+# 输出：从指定 commit 的 tarball 计算 marker（词级 / 代码区）
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Derive the sorry/marker counts for TOE-SYLVA from the repo itself, pinned to a commit.
 

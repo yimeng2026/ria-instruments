@@ -1,6 +1,6 @@
-// recount.py
-// 输出：对三棵本地树分别统计 marker（词级 vs 代码区），得到 sorry 41,482/41,947/41,966、代码区 177/531/571 —— 证明旧数不绑定 commit
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# recount.py
+# 输出：三棵本地树各自的 marker 统计，证明旧数不绑定 commit
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Re-derive the TOE-SYLVA marker counts on a commit-pinned scope.
 

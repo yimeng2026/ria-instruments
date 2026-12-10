@@ -1,6 +1,6 @@
-// axfinal.py
-// 输出：260 条公理的逐文件计数与 200 个唯一名；occurrences 之和自洽校验；产出 reports/toe-sylva-axioms-*.json
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# axfinal.py
+# 输出：260 条公理逐文件计数与唯一名，occurrences 自洽校验
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Single consistent enumeration, used to build the audit artifact.
 

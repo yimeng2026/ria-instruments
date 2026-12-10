@@ -1,6 +1,6 @@
-// weier.py
-// 输出：Mathlib 有 WeierstrassCurve 而无 ShortWeierstrassCurve
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# weier.py
+# 输出：Mathlib 有 WeierstrassCurve 而无 ShortWeierstrassCurve
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 import os
 import re

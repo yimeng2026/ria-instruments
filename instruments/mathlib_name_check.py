@@ -1,6 +1,6 @@
-// mlcheck.py
-// 输出：逐名核验 MassGap / HodgeConjecture / IsNPComplete / ShortWeierstrassCurve 等在 Mathlib 出现 0 次
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# mlcheck.py
+# 输出：逐名核验关键概念在 Mathlib 中出现 0 次
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 import json
 import os

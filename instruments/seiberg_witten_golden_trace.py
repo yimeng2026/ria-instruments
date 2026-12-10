@@ -1,6 +1,6 @@
-// golden.py
-// 输出：验证 golden trace 为生成物，并查出证书只覆盖 8 条中的 6 条
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# golden.py
+# 输出：golden trace 生成性与覆盖缺口
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Two cheap, high-information checks.
 

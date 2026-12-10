@@ -1,6 +1,6 @@
-// axclassify.py
-// 输出：按**陈述文本**（非标识符）分桶：10 著名未解 / 24 已知定理 / 37 物理 / 62 存在性 / 127 未归类
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# axclassify.py
+# 输出：按陈述文本分桶
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Extract every axiom declaration verbatim, then classify by its STATEMENT, not its name.
 

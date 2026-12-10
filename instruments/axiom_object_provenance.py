@@ -1,6 +1,6 @@
-// prov2.py
-// 输出：标注每条公理陈述里的标识符来自 Mathlib / 仅语料 / 两者皆无
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# prov2.py
+# 输出：公理陈述中标识符的来源标注
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Same question, with comments stripped (the previous pass matched axiom-looking text inside
 block comments, which is exactly the error we keep policing). Also verifies the claim that the

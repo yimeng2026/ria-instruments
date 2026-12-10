@@ -1,6 +1,6 @@
-// mprov.py
-// 输出：量化 186/260 含仅语料概念、115/260 完全不见于 Mathlib；产出 provenance CSV
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# mprov.py
+# 输出：量化仅语料概念占比；产出 provenance CSV
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Quantify how many of the 260 axioms speak ONLY about corpus-local notions.
 

@@ -1,6 +1,6 @@
-// mlprobe.py
-// 输出：确认 Mathlib v4.29.0 无 NP 完全性 / NS / YM / BSD 形式化
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# mlprobe.py
+# 输出：确认 Mathlib 无 NP 完全性 / NS / YM / BSD 形式化
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 import os
 import re

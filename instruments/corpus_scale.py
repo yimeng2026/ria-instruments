@@ -1,6 +1,6 @@
-// scale.py
-// 输出：同一归档上的规模与密度：22,453 文件 / 3,173,765 行 / 648,670 声明行（旧宣称 26,892,120 虚高 ~41x）
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# scale.py
+# 输出：规模与密度：22,453 文件 / 3,173,765 行 / 648,670 声明行
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Recompute the corpus-scale claims on the commit-pinned tarball.
 

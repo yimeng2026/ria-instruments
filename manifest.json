@@ -12,8 +12,8 @@
     {
       "path": "instruments/recount_local_trees.py",
       "origin": "recount.py",
-      "bytes": 4838,
-      "sha256": "fa510eb5d7263c81031904d92e7119f9336bf13f41ac3505719c72e2f2bf8e28",
+      "bytes": 4839,
+      "sha256": "fa38df02ccf86e9894bb0e7def7d238be8f3378c24dc77e7ae996b77794d558b",
       "purpose": "对三棵本地树分别统计 marker（词级 vs 代码区），得到 sorry 41,482/41,947/41,966、代码区 177/531/571"
     },
     {
@@ -154,5 +154,6 @@
   "repair": {
     "date": "2026-12-10",
     "reason": "published scripts used a '//' header, which is not valid Python; CI compileall caught it"
-  }
+  },
+  "verified_against_remote_at": "2026-12-10"
 }

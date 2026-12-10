@@ -5,120 +5,120 @@
     {
       "path": "instruments/identify_roots.py",
       "origin": "identify.py",
-      "bytes": 3631,
-      "sha256": "9ff183784dc3db66edb2b0f25e5344234ee74bfce5a7e7511e6e77bd31b768ea",
+      "bytes": 3628,
+      "sha256": "31aac2b7711fb5ee882407eb86c3193bd0298e9b38916b755c8cab455839a672",
       "purpose": "证明 41,947 的来源：本地三棵树实为混合目录（含 academic/ papers/ archive/ 与 vendored Mathlib），三棵树给出三组不同值"
     },
     {
       "path": "instruments/recount_local_trees.py",
       "origin": "recount.py",
-      "bytes": 4861,
-      "sha256": "3d245441c68ddab7a5e77029c93d721fbaf309b8faef3319632090f2e20acf1a",
+      "bytes": 4838,
+      "sha256": "fa510eb5d7263c81031904d92e7119f9336bf13f41ac3505719c72e2f2bf8e28",
       "purpose": "对三棵本地树分别统计 marker（词级 vs 代码区），得到 sorry 41,482/41,947/41,966、代码区 177/531/571"
     },
     {
       "path": "instruments/toe_sylva_markers.py",
       "origin": "pinned.py",
-      "bytes": 5204,
-      "sha256": "cb13b0886996beb68b72b2691048d68b502912ba8b6b5c8c65d271495b87e074",
+      "bytes": 5215,
+      "sha256": "7dcfbe6a45767c7e04eeab7ee453831ab635c5a5aa4e70ceb0991b020eefd193",
       "purpose": "从指定 commit 的 tarball 计算 22,453 个 .lean 的 marker（词级/代码区）"
     },
     {
       "path": "instruments/corpus_scale.py",
       "origin": "scale.py",
-      "bytes": 2871,
-      "sha256": "9fa80d365b404f10eec0e026cb27db162681f465a6b7050d98d12f109501aea2",
+      "bytes": 2883,
+      "sha256": "4f4eac439319efb5da54aae8daa0ab709f3e7cc7ccdc3c213355de211d79d9ef",
       "purpose": "同一归档上的规模与密度：22,453 文件 / 3,173,765 行 / 648,670 声明行"
     },
     {
       "path": "instruments/axiom_vacuity.py",
       "origin": "vacuity.py",
       "bytes": 3604,
-      "sha256": "9c4c2525717d2defe1fb04052948cdb4bfef4270768a2023f2ab00af9fd76477",
+      "sha256": "1c6dd81947a41904f33d202a531be1de2e3c44e7e88cdd50e8f09216ef7d279e",
       "purpose": "解释 263 与 260 的差额（3 行位于块注释内）并扫描空虚前提"
     },
     {
       "path": "instruments/axiom_enumerate.py",
       "origin": "axfinal.py",
-      "bytes": 7205,
-      "sha256": "3e396bbe076f513b4aebc72e2f40d5e3a4619205887002ad6b47b437eef9d31c",
+      "bytes": 7218,
+      "sha256": "9d2c16c2110a0168d68ff2cca925f0cabbc5cba2b76aa64dcda2d77b719cbc42",
       "purpose": "260 条公理的逐文件计数与 200 个唯一名；occurrences 之和自洽校验"
     },
     {
       "path": "instruments/axiom_classify.py",
       "origin": "axclassify.py",
-      "bytes": 5096,
-      "sha256": "a984e7fcec4cf2dbc8431924749b46f395a612b782fcfbe33f39767f388a7482",
+      "bytes": 5100,
+      "sha256": "aba1b2c3965f94984ed477af6c5eda3622eb37fd8eea7090f60f529942b7377d",
       "purpose": "按陈述文本分桶：10 / 24 / 37 / 62 / 127"
     },
     {
       "path": "instruments/axiom_references.py",
       "origin": "axdeps.py",
-      "bytes": 4117,
-      "sha256": "3f7674f1b01bd11f25a9ac7f0093b385a75a1f62d47927d15a0d271b0b7bdd31",
+      "bytes": 4121,
+      "sha256": "ffa357c6bdf63b4c57a29ec9d5f8dd466e9fbc5601ed1d2d1a32efb94646a7ac",
       "purpose": "哪些定理在证明体文本里引用这些公理（文本层，非 kernel）"
     },
     {
       "path": "instruments/mathlib_index.py",
       "origin": "mli.py",
-      "bytes": 2439,
-      "sha256": "13575fc47ee2561822c016c5c82e685f4fad1f862042f4e7f7bda08803103905",
+      "bytes": 2446,
+      "sha256": "34897eedcde1fd230b5798b27f35d3d42bf2bda2c767f04e1ccc48026bb22547",
       "purpose": "对被钉住的 mathlib checkout 建声明名索引（122,917 个名）"
     },
     {
       "path": "instruments/axiom_object_provenance.py",
       "origin": "prov2.py",
-      "bytes": 5099,
-      "sha256": "bd31c0f96f26b22f8fb248608a10e07e5206aeb93372bfaf9eae4a1936dd1c18",
+      "bytes": 5100,
+      "sha256": "e39adea1f2c631b4abe2f5371af7947f4173659678e4043d5dbdce3fd68f11f3",
       "purpose": "标注公理陈述中的标识符来自 Mathlib / 仅语料 / 皆无"
     },
     {
       "path": "instruments/mathlib_provenance.py",
       "origin": "mprov.py",
-      "bytes": 6810,
-      "sha256": "45011235276ef7fddae88c473ab1a65cb5e3dd259aebf97b19311bab2ac89527",
+      "bytes": 6800,
+      "sha256": "69deceb831d3d51a87ea9e20956c85f90aa3ff88cd2495938c1b66912f6f05f1",
       "purpose": "量化 186/260 含仅语料概念、115/260 完全不见于 Mathlib；产出 provenance CSV"
     },
     {
       "path": "instruments/mathlib_name_check.py",
       "origin": "mlcheck.py",
-      "bytes": 2512,
-      "sha256": "2889692e97e849d6184f7f91e9ded100d49bef7beacc0381cf45ea77fc7a1a78",
+      "bytes": 2488,
+      "sha256": "6d4c829a6bc0228e6ef36969a4d9e61e93786687c63df5c3cefe1fa855ea4da0",
       "purpose": "逐名核验 MassGap / HodgeConjecture / IsNPComplete / ShortWeierstrassCurve 等在 Mathlib 出现 0 次"
     },
     {
       "path": "instruments/mathlib_concept_probe.py",
       "origin": "mlprobe.py",
-      "bytes": 1379,
-      "sha256": "d8e5aeeb73c1dbc561b4f1d2f60a2d314a0e5717e68201db1acaf337ba9696e7",
+      "bytes": 1401,
+      "sha256": "975d5ad8c94e9ffd1c025e4117803ade499863fa48ea34cb252b9fda2e2fbbec",
       "purpose": "确认 Mathlib v4.29.0 无 NP 完全性 / NS / YM / BSD 形式化"
     },
     {
       "path": "instruments/mathlib_weierstrass.py",
       "origin": "weier.py",
-      "bytes": 1801,
-      "sha256": "375ee7a8d6b7ccaba5c2c9a8fc55482e40207408e86f797927cac9aa2f247f31",
+      "bytes": 1831,
+      "sha256": "0859fdf9ea76834b4b38b047194bd4de2b91aafab8bd127ecf3eefc70308bba5",
       "purpose": "Mathlib 有 WeierstrassCurve 而无 ShortWeierstrassCurve"
     },
     {
       "path": "instruments/seiberg_witten_counts.py",
       "origin": "verify_sw2.py",
-      "bytes": 4396,
-      "sha256": "e96701d5fd3ff8597cde1ab0060f1cd87637c83f7ae8f64e311da42037bfe2fd",
+      "bytes": 4373,
+      "sha256": "fec295964c707705400ef92b82cbe392720b1859a9211a864140d57c86ff991d",
       "purpose": "正面锚点的代码区统计（sorry=0、8 条具名公理、#print axioms 103）"
     },
     {
       "path": "instruments/seiberg_witten_axioms.py",
       "origin": "axclass.py",
-      "bytes": 3400,
-      "sha256": "d47c0497fd7c410b2a0977362cef2af903b8b6db64af39f495141eea69079b43",
+      "bytes": 3396,
+      "sha256": "db96edd0925b3a5c09b69bcc74fb4df52f35106ce1b154c5614d379131e7715e",
       "purpose": "逐条读出 8 条公理的声明现场、文献引用与 (NOT VERIFIED) 标注"
     },
     {
       "path": "instruments/seiberg_witten_golden_trace.py",
       "origin": "golden.py",
-      "bytes": 3219,
-      "sha256": "62926028fa6bdded16267cc3b32b8538edbffef2648a881fddd1329dc2dbf941",
+      "bytes": 3209,
+      "sha256": "5eaa2638253a65d444bf136e825e447c6e79036fe05eebbf01087e3ab374138e",
       "purpose": "验证 golden trace 为生成物，并查出证书只覆盖 8 条中的 6 条"
     },
     {
@@ -150,5 +150,9 @@
       "purpose": "CI：selftest + compileall"
     }
   ],
-  "updated_on": "2026-12-10"
+  "updated_on": "2026-12-10",
+  "repair": {
+    "date": "2026-12-10",
+    "reason": "published scripts used a '//' header, which is not valid Python; CI compileall caught it"
+  }
 }

@@ -1,6 +1,6 @@
-// identify.py
-// 输出：证明 41,947 的来源：本地三棵树实为混合目录（含 academic/ papers/ archive/ 与 vendored Mathlib），三棵树给出三组不同值
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# identify.py
+# 输出：证明 41,947 的来源：本地三棵树实为混合目录（含 academic/ papers/ archive/ 与 vendored Mathlib）
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Identify what the scanned roots actually are, before touching the conclusion.
 

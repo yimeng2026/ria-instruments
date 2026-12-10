@@ -1,6 +1,6 @@
-// axclass.py
-// 输出：逐条读出 8 条公理的声明现场、文献引用与 (NOT VERIFIED) 标注
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# axclass.py
+# 输出：逐条读出公理声明现场与文献标注
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Classify the 8 axiom declarations: classical mathematics vs physics assumptions.
 

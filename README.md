@@ -74,3 +74,12 @@ python instruments/mathlib_provenance.py     # 需要本地 mathlib checkout
 - CI 每次跑 `python instruments/lib.py`（回归自测，覆盖本项目真实犯过的 5 类错）与 `compileall`。
 - 误差界、运行前提与凭据策略见 **PORTABILITY.md**（要点：未闭合块注释仅 8 个文件，
   故 `sorry` 真值区间 [571, 579]，`axiom` 260 为准确值）。
+
+## 🔗 关联项目
+
+| 项目 | 关系 |
+|---|---|
+| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 复算脚本服务对象 |
+| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | 复算脚本服务对象 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)

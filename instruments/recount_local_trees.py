@@ -2,7 +2,7 @@
 # 输出：三棵本地树各自的 marker 统计，证明旧数不绑定 commit
 # 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
-"""Re-derive the TOE-SYLVA marker counts on a commit-pinned scope.
+r"""Re-derive the TOE-SYLVA marker counts on a commit-pinned scope.
 
 Problem being fixed: the widely-quoted 41,947 sorry / 223 admit / 263 axiom(opaque) /
 43 native_decide came from a scan of C:\mwtmp\gh\slim, a temp directory holding multiple

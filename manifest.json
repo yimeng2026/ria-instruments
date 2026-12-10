@@ -120,6 +120,35 @@
       "bytes": 3219,
       "sha256": "62926028fa6bdded16267cc3b32b8538edbffef2648a881fddd1329dc2dbf941",
       "purpose": "验证 golden trace 为生成物，并查出证书只覆盖 8 条中的 6 条"
+    },
+    {
+      "path": "instruments/lib.py",
+      "origin": "lib.py",
+      "bytes": 7804,
+      "sha256": "4ceecf22cfff284a09e94acd5c51e5da96610dceb930ec8f218e1d31ffba8a74",
+      "purpose": "共享仪器（剥注释/标记计数/manifest root/归档获取）+ 回归自测"
+    },
+    {
+      "path": "instruments/unbalanced_bound.py",
+      "origin": "unb.py",
+      "bytes": 0,
+      "sha256": "8e133e5d2e3a124c2caf2b024b615062fc788a957f62cb936812a32c324ca5a4",
+      "purpose": "量化未闭合块注释对计数的下偏影响（得区间 [571,579]）"
+    },
+    {
+      "path": "PORTABILITY.md",
+      "origin": "-",
+      "bytes": 0,
+      "sha256": "8dfa42f20b19949fe9a470af2a71c16453416e81d6f1a851e4be348460729a3d",
+      "purpose": "运行前提、凭据策略、已量化误差界"
+    },
+    {
+      "path": ".github/workflows/smoke.yml",
+      "origin": "-",
+      "bytes": 0,
+      "sha256": "e48b7ae357db4f97014c291b1a9e3a7799b5948388e52c5ab86261aeb4697132",
+      "purpose": "CI：selftest + compileall"
     }
-  ]
+  ],
+  "updated_on": "2026-12-10"
 }

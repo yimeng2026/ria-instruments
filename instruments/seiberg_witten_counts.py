@@ -1,6 +1,6 @@
-// verify_sw2.py
-// 输出：正面锚点的代码区统计（sorry=0、8 条具名公理、#print axioms 103）
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# verify_sw2.py
+# 输出：正面锚点的代码区统计
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Context-aware re-check of the sorry / postulate / axiom counts.
 

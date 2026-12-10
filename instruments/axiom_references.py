@@ -1,6 +1,6 @@
-// axdeps.py
-// 输出：哪些定理在证明体文本里引用了这些公理（文本层，非 kernel 依赖）
-// 本文件由 ria-instruments 收录；锚点见 README.md
+# axdeps.py
+# 输出：定理对公理的文本引用（非 kernel 依赖）
+# 本文件由 ria-instruments 收录；锚点见 README.md，运行前提见 PORTABILITY.md
 
 """Verbatim verification: which theorems actually cite which famous-result axiom.
 

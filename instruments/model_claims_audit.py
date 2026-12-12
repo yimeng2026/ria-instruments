@@ -98,9 +98,17 @@ def endpoint_surrogate(rec):
     return []
 
 
+def trust_chain(rec):
+    dtc = rec.get("data_trust_chain") or {}
+    if dtc.get("mismatches") and not dtc.get("reconciled", False):
+        return ["RIA-J-TRUSTCHAIN"]
+    return []
+
+
 def audit(rec):
     return sorted(set(bench_leak(rec) + headline_decomp(rec) + license_ok(rec)
-                      + judge_conflict(rec) + endpoint_surrogate(rec)))
+                      + judge_conflict(rec) + endpoint_surrogate(rec)
+                      + trust_chain(rec)))
 
 
 # 锚点（与 evidence-schema 同步；来源核实 2026-12-12）
@@ -149,7 +157,21 @@ def selftest():
     assert audit(RADAR) == [], audit(RADAR)
     assert audit(VCC) == [], audit(VCC)
     assert audit(MEDGPT) == ["RIA-J-ENDPOINT", "RIA-J-JUDGECONFLICT"], audit(MEDGPT)
-    print("selftest OK: sage-med 全触发 / radar·vcc 零误报 / medgpt 裁判冲突+替代终点双触发")
+    hx = json.loads(r'''
+    {"id":"ANCHOR-HXJK","product":"广东和信健康 IVD(NMPA 2024第15号)",
+     "release":{"claims_open":false},
+     "claims":[{"text":"有效性/注册","headline":true}],
+     "data_trust_chain":{"mismatches":["汇总表检测时间≠原始仪器记录","报告鉴定结果≠原始文件"],
+       "reconciled":false}}
+    ''')
+    clean = json.loads(r'''
+    {"id":"ANCHOR-TRUSTCLEAN","product":"x","release":{"claims_open":false},
+     "claims":[{"text":"有效性","headline":true}],
+     "data_trust_chain":{"mismatches":[],"reconciled":true}}
+    ''')
+    assert audit(hx) == ["RIA-J-TRUSTCHAIN"], audit(hx)
+    assert audit(clean) == [], audit(clean)
+    print("selftest OK: sage-med全触发 / radar·vcc零误报 / medgpt双触发 / hxjk信任链触发+clean零误报")
 
 
 if __name__ == "__main__":
